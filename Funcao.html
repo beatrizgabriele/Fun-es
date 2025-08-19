@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Exercícios JavaScript - Data, Math e String</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<h1>Funções - Data, Math e String</h1>
+ 
+  <section>
+<h2>   Formatador de Data Atual</h2>
+<button onclick="formatarDataAtual()">Mostrar Data Atual</button>
+<div class="resultado" id="res1"></div>
+</section>
+ 
+  <section>
+<h2>  Calculadora de Idade</h2>
+<label for="nasc2">Data de Nascimento (aaaa-mm-dd):</label>
+<input type="date" id="nasc2" />
+<button onclick="calcularIdadeInput()">Calcular Idade</button>
+<div class="resultado" id="res2"></div>
+</section>
+ 
+  <section>
+<h2>  Verificador de Fim de Semana</h2>
+<label for="data3">Data (aaaa-mm-dd):</label>
+<input type="date" id="data3" />
+<button onclick="ehFimDeSemanaInput()">Verificar</button>
+<div class="resultado" id="res3"></div>
+</section>
+ 
+  <section>
+<h2>  Sorteador de Número</h2>
+<label for="min4">Mínimo:</label>
+<input type="number" id="min4" />
+<label for="max4">Máximo:</label>
+<input type="number" id="max4" />
+<button onclick="sortearNumeroInput()">Sortear</button>
+<div class="resultado" id="res4"></div>
+</section>
+ 
+  <section>
+<h2> Calculadora de Desconto</h2>
+<label for="preco5">Preço:</label>
+<input type="number" step="0.01" id="preco5" />
+<label for="desc5">Porcentagem de desconto (%):</label>
+<input type="number" step="0.01" id="desc5" />
+<button onclick="calcularPrecoComDescontoInput()">Calcular</button>
+<div class="resultado" id="res5"></div>
+</section>
+ 
+  <section>
+<h2>  Calculadora de IMC</h2>
+<label for="peso6">Peso (kg):</label>
+<input type="number" step="0.1" id="peso6" />
+<label for="altura6">Altura (m):</label>
+<input type="number" step="0.01" id="altura6" />
+<button onclick="calcularIMCInput()">Calcular IMC</button>
+<div class="resultado" id="res6"></div>
+</section>
+ 
+  <section>
+<h2>  Limpador de CPF</h2>
+<label for="cpf7">CPF (ex: 123.456.789-00):</label>
+<input type="text" id="cpf7" />
+<button onclick="limparCPFInput()">Limpar CPF</button>
+<div class="resultado" id="res7"></div>
+</section>
+ 
+  <section>
+<h2>  Extrator de Domínio de E-mail</h2>
+<label for="email8">E-mail:</label>
+<input type="text" id="email8" />
+<button onclick="extrairDominioInput()">Extrair Domínio</button>
+<div class="resultado" id="res8"></div>
+</section>
+ 
+  <section>
+<h2>  Criador de "Slug" para URL</h2>
+<label for="titulo9">Título:</label>
+<input type="text" id="titulo9" />
+<button onclick="criarSlugInput()">Criar Slug</button>
+<div class="resultado" id="res9"></div>
+</section>
+ 
+  <section>
+<h2>  Inversor de Palavras</h2>
+<label for="palavra10">Palavra:</label>
+<input type="text" id="palavra10" />
+<button onclick="inverterPalavraInput()">Inverter</button>
+<div class="resultado" id="res10"></div>
+</section>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
